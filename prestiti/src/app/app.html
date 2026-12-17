@@ -4,7 +4,20 @@
 </header>
 
 <main class="contenuto">
-  <p>Registro dei notebook, dei tablet e dei proiettori concessi in comodato d'uso.</p>
+  <section class="riepilogo">
+    <label class="campo">
+      Richiedente
+      <input type="text"
+        placeholder="Nome e cognome">
+    </label>
+    <p>Richieste registrate: </p>
+    <p class="messaggio"></p>
+  </section>
 
-  <app-scheda-dispositivo />
+  <div class="elenco">
+    <app-scheda-dispositivo [dispositivo]="primoDispositivo"/>
+    <app-scheda-dispositivo [dispositivo]="secondoDispositivo" [compatta]="true" />
+    <app-scheda-dispositivo [dispositivo]="terzoDispositivo" [compatta]="true" />
+  </div>
+
 </main>

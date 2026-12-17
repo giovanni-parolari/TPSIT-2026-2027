@@ -28,4 +28,9 @@ export class SchedaDispositivo {
     const percentuale = (anniTrascorsi / this.VITA_ATTESA_ANNI) * 100;
     return Math.min(100, Math.max(0, Math.round(percentuale)));
   }
+
+  aggiornaRichiedente(evento: Event): void {
+    const campo = evento.target as HTMLInputElement;
+    console.log(campo)
+  }
 }
